@@ -1,0 +1,9 @@
+:root {
+  --header-color: purple;
+}
+footer {
+  --header-color: black;
+}
+main {
+  --header-color: rgb(96, 108, 39);
+}
